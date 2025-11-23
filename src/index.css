@@ -1,0 +1,49 @@
+body{
+  margin: 0;
+}
+
+.Home{
+  background-color: red;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+}
+
+#theForm{
+  background-color: white;
+  padding: 40px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+input{
+  width: 100%;
+}
+
+.loginBtn{
+  background-color: green;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px 0px;
+  width: 100%;
+  border-radius: 5px;
+  transform: translateY(-2px);
+  transition: transform 0.15s;
+}
+
+.loginBtn:hover{
+  transform: none;
+  cursor: pointer
+}
+
+.Dash{
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
